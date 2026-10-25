@@ -4,7 +4,7 @@ export const teaEvent = {
   date: 'Sunday, 1 November 2026',
   time: '3:00 PM – 5:00 PM',
   venue: 'Pohon Beringin Cafe, Bukit Katil, Melaka',
-  admission: 50,
+  admission: 100,
   deadline: '29 October 2026',
   highlights: [
     { title: 'Hi-tea', text: 'Enjoy a relaxed tea gathering.' },
