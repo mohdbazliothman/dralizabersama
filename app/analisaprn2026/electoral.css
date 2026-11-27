@@ -19,3 +19,45 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px;border
 
  h1,h2,h3,h4 {font-family:inherit} .button {min-height:0;padding:8px 12px;gap:8px;line-height:1.5} .eyebrow {display:block} 
 }
+
+.electoral-dashboard .overview-centres {
+  display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 22px;
+  align-items: start; margin: 28px 0;
+}
+.electoral-dashboard .overview-centres .panel { border-radius: 20px; padding: 28px; margin: 0; }
+.electoral-dashboard .overview-centres h2 { font-size: 22px; line-height: 1.35; letter-spacing: -.025em; }
+.electoral-dashboard .overview-centres .panel-heading p { font-size: 13px; line-height: 1.6; }
+.electoral-dashboard .overview-centres .centre-kicker { font-size: 10px; letter-spacing: .12em; margin-bottom: 10px; }
+.electoral-dashboard .centre-picker { display: grid; gap: 10px; font-size: 14px; color: var(--muted); }
+.electoral-dashboard .centre-picker select { width: 100%; min-width: 0; padding: 12px 34px 12px 15px; border: 1px solid var(--border); border-radius: 30px; background: var(--input); color: var(--text); font-size: 14px; min-height: 48px; }
+.electoral-dashboard .centre-display-toggle { display: flex; flex-wrap: wrap; gap: 4px; margin: 20px 0; }
+.electoral-dashboard .centre-display-toggle button { border: 1px solid transparent; border-radius: 30px; padding: 10px 16px; min-height: 44px; color: var(--muted); background: transparent; font-size: 14px; }
+.electoral-dashboard .centre-display-toggle button[aria-pressed=true] { background: var(--input); border-color: var(--border); color: var(--text); font-weight: 700; }
+.electoral-dashboard .centre-party-choice { display: flex; flex-wrap: wrap; gap: 12px 22px; border: 0; padding: 0 0 20px; margin: 0; }
+.electoral-dashboard .centre-party-choice label { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 15px; cursor: pointer; }
+.electoral-dashboard .centre-party-choice input { width: 20px; height: 20px; accent-color: #bd9200; }
+.electoral-dashboard .centre-selected { padding-top: 24px; border-top: 1px solid var(--border); }
+.electoral-dashboard .centre-selected h3 { font-size: 19px; font-weight: 700; line-height: 1.4; letter-spacing: -.02em; }
+.electoral-dashboard .centre-selected p { margin-top: 9px; color: var(--muted); font-size: 14px; }
+.electoral-dashboard .centre-summary-chart { width: 100%; min-width: 0; height: 340px; margin: 22px 0 12px; }
+.electoral-dashboard .centre-note { font-size: 12px; line-height: 1.7; color: var(--muted); margin-top: 12px; }
+.electoral-dashboard .centre-values { margin-top: 20px; border-top: 1px solid var(--border); padding-top: 14px; }
+.electoral-dashboard .centre-values summary { cursor: pointer; padding: 8px 0; font-size: 13px; }
+.electoral-dashboard .centre-scale { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: 11px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+.electoral-dashboard .centre-ranking { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 22px; }
+.electoral-dashboard .centre-ranking-label { display: grid; grid-template-columns: minmax(0,1fr) auto; align-items: baseline; gap: 12px; font-size: 14px; line-height: 1.45; }
+.electoral-dashboard .centre-ranking-label strong { font-size: 18px; font-variant-numeric: tabular-nums; }
+.electoral-dashboard .centre-bar-track { margin-top: 9px; height: 13px; border-radius: 20px; background: var(--border); overflow: hidden; }
+.electoral-dashboard .centre-bar-track > div { height: 100%; border-radius: inherit; background: #facc15; }
+.electoral-dashboard .centre-ranking p { font-size: 13px; color: var(--muted); margin-top: 6px; }
+@media (max-width: 1200px) { .electoral-dashboard .overview-centres { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 480px) {
+  .electoral-dashboard .overview-centres { gap: 24px; }
+  .electoral-dashboard .overview-centres .panel { padding: 20px 16px; border-radius: 18px; }
+  .electoral-dashboard .overview-centres h2 { font-size: 20px; }
+  .electoral-dashboard .centre-picker select { font-size: 13px; }
+  .electoral-dashboard .centre-display-toggle button { padding: 10px 13px; font-size: 13px; }
+  .electoral-dashboard .centre-party-choice { gap: 4px 16px; }
+  .electoral-dashboard .centre-party-choice label { font-size: 14px; }
+  .electoral-dashboard .centre-summary-chart { height: 300px; }
+}
