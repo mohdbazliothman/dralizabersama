@@ -1,0 +1,279 @@
+[
+  {
+    "file": "Dosier_DUN_Bukit_Katil.docx",
+    "bytes": 122244,
+    "sha256": "0e6f8b8cd9b6ffcf13d73aee93227fcf344d765250319a90b0dc2428f7d26316",
+    "status": "inspected",
+    "paragraphs": 43,
+    "tables": 12,
+    "characters": 7806,
+    "role": "Context only. Scenario/strategy text is not exported; not an election result source."
+  },
+  {
+    "file": "ge15_ballots.csv",
+    "bytes": 35089711,
+    "sha256": "7a38a3b9fb46b23f40d644d33af76e932f5b28cb22b1abd29c8b0446c3535fb5",
+    "status": "inspected",
+    "records": 173844,
+    "columns": [
+      "date",
+      "election",
+      "state",
+      "seat",
+      "dm",
+      "pm",
+      "saluran",
+      "ballot_order",
+      "candidate_uid",
+      "name_on_ballot",
+      "name",
+      "sex",
+      "ethnicity",
+      "age",
+      "party_on_ballot",
+      "party_uid",
+      "party",
+      "coalition_uid",
+      "coalition",
+      "votes",
+      "votes_perc"
+    ],
+    "missing": {
+      "votes_perc": 8
+    },
+    "duplicates": 0,
+    "dates": [
+      "2022-11-19",
+      "2022-12-07"
+    ]
+  },
+  {
+    "file": "Household Expenditure by DUN.csv",
+    "bytes": 98562,
+    "sha256": "4adc6afde71cb58a4d6271bcbd9c1be2d2bcfaa18a93a1c7a0e422575ea85ea2",
+    "status": "inspected",
+    "records": 1800,
+    "columns": [
+      "date",
+      "state",
+      "parlimen",
+      "dun",
+      "expenditure"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "2019-01-01",
+      "2022-01-01",
+      "2024-01-01"
+    ]
+  },
+  {
+    "file": "Household Income by DUN.csv",
+    "bytes": 105990,
+    "sha256": "49572670c9b3e33f75e127eb9d6e14c4d40b21e9a6976f5a77b41fd7a51f52cd",
+    "status": "inspected",
+    "records": 1800,
+    "columns": [
+      "date",
+      "state",
+      "parlimen",
+      "dun",
+      "income_median",
+      "income_mean"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "1/1/2019",
+      "1/1/2022",
+      "1/1/2024"
+    ]
+  },
+  {
+    "file": "Income Inequality by DUN.csv",
+    "bytes": 100157,
+    "sha256": "0115fa17844ac4e62b55f076975d8e695c63ac5f4634dfa09349fa6c52e14d1a",
+    "status": "inspected",
+    "records": 1800,
+    "columns": [
+      "date",
+      "state",
+      "parlimen",
+      "dun",
+      "gini"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "2019-01-01",
+      "2022-01-01",
+      "2024-01-01"
+    ]
+  },
+  {
+    "file": "Laporan_Bukit_Katil_Versi_3_By_Bazli.pdf",
+    "bytes": 3060849,
+    "sha256": "d2022cc2ae936eb962b0b7ab59166236d80e8633ef4c92b0eba98976d04f85e9",
+    "status": "inspected",
+    "pages": 42,
+    "characters": 50730,
+    "role": "Pre-election analysis dated 18 August 2026, not observed 2026 results."
+  },
+  {
+    "file": "LFS by DUN (1).csv",
+    "bytes": 147312,
+    "sha256": "7513eb4f039fe180a9ff02e9fbac6ce91e8441d7a6eb8d30e9f06419673d0b8e",
+    "status": "inspected",
+    "records": 1800,
+    "columns": [
+      "date",
+      "state",
+      "parlimen",
+      "dun",
+      "lf",
+      "lf_employed",
+      "lf_unemployed",
+      "lf_outside",
+      "u_rate",
+      "p_rate",
+      "ep_ratio"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "2021-01-01",
+      "2022-01-01",
+      "2023-01-01"
+    ]
+  },
+  {
+    "file": "LFS by DUN.csv",
+    "bytes": 147312,
+    "sha256": "7513eb4f039fe180a9ff02e9fbac6ce91e8441d7a6eb8d30e9f06419673d0b8e",
+    "status": "inspected",
+    "records": 1800,
+    "columns": [
+      "date",
+      "state",
+      "parlimen",
+      "dun",
+      "lf",
+      "lf_employed",
+      "lf_unemployed",
+      "lf_outside",
+      "u_rate",
+      "p_rate",
+      "ep_ratio"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "2021-01-01",
+      "2022-01-01",
+      "2023-01-01"
+    ]
+  },
+  {
+    "file": "mlk_se14_ballots.csv",
+    "bytes": 562655,
+    "sha256": "c9f82d23b603f7b68be2a8bae9fce7e30e68805b941c6a847631425863c3f87d",
+    "status": "inspected",
+    "records": 2925,
+    "columns": [
+      "date",
+      "election",
+      "state",
+      "seat",
+      "dm",
+      "pm",
+      "saluran",
+      "ballot_order",
+      "candidate_uid",
+      "name_on_ballot",
+      "name",
+      "sex",
+      "ethnicity",
+      "age",
+      "party_on_ballot",
+      "party_uid",
+      "party",
+      "coalition_uid",
+      "coalition",
+      "votes",
+      "votes_perc"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "2018-05-09"
+    ]
+  },
+  {
+    "file": "Population by DUN.csv",
+    "bytes": 694544,
+    "sha256": "703d2356117f8842a5b7379f758a574541f2b6bf821bdaf0300ef9c0692f47a5",
+    "status": "inspected",
+    "records": 9000,
+    "columns": [
+      "date",
+      "state",
+      "parlimen",
+      "dun",
+      "sex",
+      "age",
+      "ethnicity",
+      "population"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "2020-01-01",
+      "2021-01-01",
+      "2022-01-01"
+    ]
+  },
+  {
+    "file": "Poverty by DUN.csv",
+    "bytes": 97330,
+    "sha256": "e8b815f03398bb42d573a01a6e58ac4c63c5948faa45517f1e00a755c8e4c044",
+    "status": "inspected",
+    "records": 1800,
+    "columns": [
+      "date",
+      "state",
+      "parlimen",
+      "dun",
+      "poverty_absolute"
+    ],
+    "missing": {},
+    "duplicates": 0,
+    "dates": [
+      "2019-01-01",
+      "2022-01-01",
+      "2024-01-01"
+    ]
+  },
+  {
+    "file": "Scoresheet_N17_v1.xlsx",
+    "bytes": 23645,
+    "sha256": "f055b63b75e745d7cd4fa0102851512ac72009bade755e01c8046fc14d7dea6f",
+    "status": "inspected",
+    "sheets": [
+      "PACA_tempat",
+      "Sheet1"
+    ]
+  },
+  {
+    "file": "Voter Data.xlsx",
+    "bytes": 4728249,
+    "sha256": "02cf4c7f4d9afbf9f0ed4c97d1ada2a7ebda3d7e0a476b24378e07a88c59a8bb",
+    "status": "inspected",
+    "sheets": [
+      "Ringkasan Kawasan",
+      "Master Voter",
+      "Pertama PRN - Anggaran",
+      "Baharu Sejak PRU15"
+    ]
+  }
+]

@@ -1,0 +1,283 @@
+{
+  "recorded": {
+    "PH": 8329.0,
+    "PN": 14444.0,
+    "BERSAMA": 1057.0,
+    "BEBAS": 108.0
+  },
+  "valid": 23938.0,
+  "checks": [
+    {
+      "check": "Pertama PRN - Anggaran",
+      "expected": 5938,
+      "actual": 5938,
+      "status": "pass"
+    },
+    {
+      "check": "Baharu Sejak PRU15",
+      "expected": 2867,
+      "actual": 2867,
+      "status": "pass"
+    },
+    {
+      "check": "Register discrepancy SK Bukit Beruang/4",
+      "status": "review",
+      "actual": 716.0,
+      "expected": 724
+    },
+    {
+      "check": "Register discrepancy Kolej Vokasional Melaka Tengah/4",
+      "status": "review",
+      "actual": 566.0,
+      "expected": 556
+    },
+    {
+      "check": "LFS duplicate file excluded",
+      "status": "pass",
+      "actual": true,
+      "expected": true
+    }
+  ],
+  "aliases": [
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH KEBANGSAAN BUKIT BERUANG",
+      "canonical": "SK Bukit Beruang"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH KEBANGSAAN KAMPUNG TUN RAZAK",
+      "canonical": "SK Kampung Tun Razak"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "KOLEJ VOKASIONAL MELAKA TENGAH",
+      "canonical": "Kolej Vokasional Melaka Tengah"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH KEBANGSAAN DATO DEMANG HUSSIN",
+      "canonical": "SK Dato Demang Hussin"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH KEBANGSAAN BUKIT BARU",
+      "canonical": "SK Bukit Baru"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH JENIS KEBANGSAAN (CINA) KEH SENG",
+      "canonical": "SJK (C) Keh Seng"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH MENENGAH KEBANGSAAN BUKIT KATIL",
+      "canonical": "SMK Bukit Katil"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH KEBANGSAAN JLN DATUK PALEMBANG",
+      "canonical": "SK Jalan Datuk Palembang"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH MENENGAH KEBANGSAAN BUKIT BARU",
+      "canonical": "SMK Bukit Baru"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH RENDAH AGAMA JAIM AR RAHMAN, BUKIT PULAU",
+      "canonical": "SRA JAIM Ar-Rahman"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "SEKOLAH RENDAH AGAMA JAIM PADANG JAMBU",
+      "canonical": "SRA JAIM Padang Jambu"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "DEWAN SRI BERUANG KEM ASKAR WATANIAH",
+      "canonical": "Dewan Sri Beruang"
+    },
+    {
+      "source": "Voter Data.xlsx",
+      "raw": "BILIK MAKLUMAT BALAI POLIS BUKIT BARU",
+      "canonical": "Balai Polis Bukit Baru"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEK. MENENGAH KEBANGSAAN BUKIT BARU",
+      "canonical": "SMK Bukit Baru"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEKOLAH KEBANGSAAN BUKIT BERUANG",
+      "canonical": "SK Bukit Beruang"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEK. RENDAH AGAMA PADANG JAMBU",
+      "canonical": "SRA JAIM Padang Jambu"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEK. JENIS KEBANGSAAN © KEH SENG",
+      "canonical": "SJK (C) Keh Seng"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SK JALAN DATUK PALEMBANG",
+      "canonical": "SK Jalan Datuk Palembang"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEK. RENDAH AGAMA JAIM AR-RAHMAN",
+      "canonical": "SRA JAIM Ar-Rahman"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEKOLAH KEBANGSAAN BUKIT BARU",
+      "canonical": "SK Bukit Baru"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "KOLEJ VOKASIONAL MELAKA TENGAH",
+      "canonical": "Kolej Vokasional Melaka Tengah"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEK. KEBANGSAAN KG. TUN RAZAK",
+      "canonical": "SK Kampung Tun Razak"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEK. KEBANGSAAN DATO' DEMANG HUSSIN",
+      "canonical": "SK Dato Demang Hussin"
+    },
+    {
+      "source": "Scoresheet_N17_v1.xlsx",
+      "raw": "SEKOLAH MENENGAH KEBANGSAAN BUKIT KATIL",
+      "canonical": "SMK Bukit Katil"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "Bilik Maklumat Balai Polis Bukit Baru",
+      "canonical": "Balai Polis Bukit Baru"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "Dewan Sri Beruang Kem Askar Wataniah",
+      "canonical": "Dewan Sri Beruang"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SMK Bukit Baru",
+      "canonical": "SMK Bukit Baru"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SRA (JAIM) Padang Jambu",
+      "canonical": "SRA JAIM Padang Jambu"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SJK (C) Keh Seng",
+      "canonical": "SJK (C) Keh Seng"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SK Jalan Datuk Palembang",
+      "canonical": "SK Jalan Datuk Palembang"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SRA (JAIM) Bukit Pulau",
+      "canonical": "SRA JAIM Ar-Rahman"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SK Bukit Baru",
+      "canonical": "SK Bukit Baru"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "Kolej Vokasional Melaka Tengah",
+      "canonical": "Kolej Vokasional Melaka Tengah"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SRA (JAIM) Bukit Katil",
+      "canonical": "SRA JAIM Bukit Katil"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "SK Dato' Demang Hussin",
+      "canonical": "SK Dato Demang Hussin"
+    },
+    {
+      "source": "mlk_se14_ballots.csv",
+      "raw": "Undi Pos",
+      "canonical": "Undi Pos"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "Bilik Maklumat Balai Polis Bukit Baru",
+      "canonical": "Balai Polis Bukit Baru"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "Dewan Sri Beruang Kem Askar Wataniah",
+      "canonical": "Dewan Sri Beruang"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SMK Bukit Baru",
+      "canonical": "SMK Bukit Baru"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SRA (JAIM) Padang Jambu",
+      "canonical": "SRA JAIM Padang Jambu"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SJK (C) Keh Seng",
+      "canonical": "SJK (C) Keh Seng"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SK Jalan Datuk Palembang",
+      "canonical": "SK Jalan Datuk Palembang"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SRA (JAIM) Al - Rahman Bukit Pulau",
+      "canonical": "SRA JAIM Ar-Rahman"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SK Bukit Baru",
+      "canonical": "SK Bukit Baru"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "Kolej Vokasional Melaka Tengah",
+      "canonical": "Kolej Vokasional Melaka Tengah"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SK Dato' Demang Hussin",
+      "canonical": "SK Dato Demang Hussin"
+    },
+    {
+      "source": "ge15_ballots.csv",
+      "raw": "SMK Bukit Katil",
+      "canonical": "SMK Bukit Katil"
+    }
+  ],
+  "missing": [
+    "Master Voter - PRN Melaka 2026.xlsx",
+    "keputusan prn 20 nov 21 bukit katil.png",
+    "MAP.pdf"
+  ]
+}

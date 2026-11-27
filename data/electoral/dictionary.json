@@ -1,0 +1,16 @@
+{
+  "streams": "One row per election × district × canonical centre × stream. Counts, not persons.",
+  "votes": "Party votes; null is missing, 0 is recorded zero. Non-contesting party absent.",
+  "complete": "All contesting-party cells recorded; does not imply official final completeness.",
+  "registered": "2026 scoresheet denominator only; null if absent.",
+  "registerSnapshot": "Count from separate October register; not silently used for turnout.",
+  "ballots": "Scoresheet ballot papers in box.",
+  "valid": "Sum of all recorded candidate votes if complete.",
+  "turnout": "SUM(ballots)/SUM(registered)*100 only on rows with both fields.",
+  "voteShare": "Party votes / valid votes within the same selected coverage × 100.",
+  "completeness": "2026 complete streams / register/scoresheet union streams. Historical coverage not certified.",
+  "demographics": "Whole-register aggregate bins only; no identity fields exported.",
+  "firstEligibility": "DOB 2000-11-21 through 2008-11-14; age-based estimate from source definition.",
+  "newEligibility": "DOB 2004-11-20 through 2008-11-14; age-based estimate, not observed new registration.",
+  "socio": "One original metric per DUN/year; source units preserved."
+}
